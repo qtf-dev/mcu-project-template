@@ -1,10 +1,10 @@
 ﻿#requires -Version 5.1
 <#
 .SYNOPSIS
-    一键拉取 MCU 模板工程所依赖的四大基础组件（Git Submodule）。
+    一键拉取 Keil MDK 模板工程所依赖的四大基础组件（Git Submodule）。
 .DESCRIPTION
-    将 embedded-time、embedded-ring-buffer、embedded-logger、embedded-coro
-    分别挂载至 components/utilities/ 与 middlewares/ 标准路径下。
+    将 embedded-time、embedded-ring-buffer、embedded-logger 挂载至 libs/，
+    将 embedded-coro 挂载至 middlewares/coro。
 .PARAMETER UseHttps
     指定此开关时改用 HTTPS 协议克隆（默认使用 SSH）。
 #>
@@ -39,9 +39,9 @@ try
     }
 
     $submodules = @(
-        @{ Name = "embedded-time";        Path = "components/utilities/time" },
-        @{ Name = "embedded-ring-buffer"; Path = "components/utilities/ring_buffer" },
-        @{ Name = "embedded-logger";      Path = "components/utilities/logger" },
+        @{ Name = "embedded-time";        Path = "libs/time" },
+        @{ Name = "embedded-ring-buffer"; Path = "libs/ring_buffer" },
+        @{ Name = "embedded-logger";      Path = "libs/logger" },
         @{ Name = "embedded-coro";        Path = "middlewares/coro" }
     )
 

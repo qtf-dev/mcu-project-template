@@ -339,7 +339,7 @@
               <MiscControls></MiscControls>
               <Define></Define>
               <Undefine></Undefine>
-              <IncludePath>..\..\app\inc;..\..\components\bsp\inc;..\..\components\hardware\inc;..\..\components\hal\inc;..\..\components\utilities\time\inc;..\..\components\utilities\ring_buffer\inc;..\..\components\utilities\logger\inc;..\..\middlewares\coro\inc;..\..\system\inc</IncludePath>
+              <IncludePath>..\..\app\inc;..\..\components\bsp\inc;..\..\components\hardware\inc;..\..\components\hal\inc;..\..\libs\time\inc;..\..\libs\ring_buffer\inc;..\..\libs\logger\inc;..\..\middlewares\coro\inc;..\..\system\inc</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -401,64 +401,46 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>Components/BSP</GroupName>
+          <GroupName>Components</GroupName>
           <Files/>
         </Group>
         <Group>
-          <GroupName>Components/Hardware</GroupName>
-          <Files/>
-        </Group>
-        <Group>
-          <GroupName>Components/HAL</GroupName>
-          <Files/>
-        </Group>
-        <Group>
-          <GroupName>Components/Utilities/Time</GroupName>
+          <GroupName>Libs</GroupName>
           <Files>
             <File>
               <FileName>sys_time.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\components\utilities\time\src\sys_time.c</FilePath>
+              <FilePath>..\..\libs\time\src\sys_time.c</FilePath>
             </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>Components/Utilities/RingBuffer</GroupName>
-          <Files>
             <File>
               <FileName>ring_buffer.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\components\utilities\ring_buffer\src\ring_buffer.c</FilePath>
+              <FilePath>..\..\libs\ring_buffer\src\ring_buffer.c</FilePath>
             </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>Components/Utilities/Log</GroupName>
-          <Files>
             <File>
               <FileName>log.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\components\utilities\logger\src\log.c</FilePath>
+              <FilePath>..\..\libs\logger\src\log.c</FilePath>
             </File>
             <File>
               <FileName>log_channel.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\components\utilities\logger\src\log_channel.c</FilePath>
+              <FilePath>..\..\libs\logger\src\log_channel.c</FilePath>
             </File>
             <File>
               <FileName>log_fmt.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\components\utilities\logger\src\log_fmt.c</FilePath>
+              <FilePath>..\..\libs\logger\src\log_fmt.c</FilePath>
             </File>
             <File>
               <FileName>log_port.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\components\utilities\logger\src\log_port.c</FilePath>
+              <FilePath>..\..\libs\logger\src\log_port.c</FilePath>
             </File>
           </Files>
         </Group>
         <Group>
-          <GroupName>Middlewares/Coro</GroupName>
+          <GroupName>Middlewares</GroupName>
           <Files>
             <File>
               <FileName>coro.c</FileName>
@@ -493,7 +475,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>Drivers/MCU_StdPeriph</GroupName>
+          <GroupName>Drivers</GroupName>
           <Files/>
         </Group>
       </Groups>
